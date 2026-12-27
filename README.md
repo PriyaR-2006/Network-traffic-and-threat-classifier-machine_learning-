@@ -221,7 +221,7 @@ These figures are the project's documented results. They are included for compar
 
 **Your Name**
 
-GitHub: [YOUR_GITHUB_PROFILE](https://github.com/YOUR_USERNAME)
+GitHub: https://github.com/PriyaR-2006
 
 ## 📄 License
 
