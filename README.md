@@ -222,7 +222,3 @@ These figures are the project's documented results. They are included for compar
 **Your Name**
 
 GitHub: https://github.com/PriyaR-2006
-
-## 📄 License
-
-Choose and add a suitable open-source license if you intend to distribute or reuse this project under specific terms.
